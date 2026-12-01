@@ -1,1 +1,1 @@
-# Mint-bot
+// Placeholder README; full setup documentation is in SETUP.md.
