@@ -1,0 +1,21 @@
+# Render Blueprint: connect this repository as a Blueprint and Render creates the worker.
+# sync: false keeps values out of Git and asks you to provide them in Render.
+services:
+  - type: worker
+    name: robinhood-free-mint-bot
+    runtime: node
+    plan: starter
+    region: virginia
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: PRIVATE_KEY
+        sync: false
+      - key: RPC_HTTP_URL
+        sync: false
+      - key: RPC_WSS_URL
+        sync: false
+      - key: NFT_CONTRACT_ADDRESS
+        sync: false
+      - key: MINT_START_UTC_ISO
+        sync: false
